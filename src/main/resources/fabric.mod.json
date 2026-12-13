@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ipoteka",
+  "version": "${version}",
+  "name": "Ипотека",
+  "description": "Город с хрущёвкой, ДолгоБанк, кражи, сигнализация и милиция.",
+  "authors": ["you"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.ipoteka.Ipoteka"],
+    "client": ["ru.ipoteka.client.IpotekaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
